@@ -53,6 +53,8 @@ lanczos
 
 //!HOOK MAINPRESUB
 //!BIND HOOKED
+//!WIDTH OUTPUT.w
+//!HEIGHT OUTPUT.h
 //!DESC mpv360 - 360° Video Viewer
 
 #define M_PI 3.1415926535897932
